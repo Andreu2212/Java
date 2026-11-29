@@ -1,0 +1,28 @@
+# Сборка Maven
+target/
+*.class
+
+# IDE
+.idea/
+*.iml
+*.ipr
+*.iws
+.vscode/
+.project
+.classpath
+.settings/
+
+# Отчёты не загружаются в репозиторий
+reports/
+
+# Временные и системные файлы
+*.log
+*.tmp
+*.bak
+.DS_Store
+Thumbs.db
+desktop.ini
+~$*
+
+# Локальные настройки Maven
+.mvn/wrapper/maven-wrapper.jar
